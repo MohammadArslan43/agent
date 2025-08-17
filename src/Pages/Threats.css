@@ -1,0 +1,64 @@
+.threats {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.input-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  flex: 1;
+  min-width: 150px;
+}
+
+.input-group button {
+  padding: 8px 12px;
+  background: #1f2a40;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+button {
+ margin-left: 10px;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: red;
+  margin-top: 4px;
+
+}
+td {
+  
+  font-size: 12px;
+}
+.fan {
+  background-color: green;
+  width: 70px;
+}
+.input-group input[type="file"] {
+  border: none;
+  padding: 5px;
+  background-color: #f9f9f9;
+}

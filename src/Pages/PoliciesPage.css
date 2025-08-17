@@ -1,0 +1,37 @@
+.policies {
+  padding: 40px;
+  margin-top: 10px;
+  background: white
+}
+
+.policy-form {
+  margin-bottom: 30px;
+}
+
+.policy-form input,
+.policy-form textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+.policy-form button {
+  padding: 10px 20px;
+}
+
+.policy-list {
+  list-style: none;
+  padding: 0;
+}
+
+.policy-list li {
+  background: #f5f5f5;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.policy-list button {
+  margin-right: 10px;
+}
